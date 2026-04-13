@@ -1,0 +1,1 @@
+This repository contains the code used in the project “Breast Ultrasound Imaging Classification and Segmentation: U-Net vs. Attention U-Net.” It also includes the report and poster developed within the scope of the project.
